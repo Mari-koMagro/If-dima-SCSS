@@ -1,0 +1,53 @@
+.primary-btn {
+  padding: 12px 24px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  background-color: blue;
+  color: white;
+}
+
+.success-btn {
+  padding: 12px 24px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  background-color: green;
+  color: white;
+}
+
+.danger-btn {
+  padding: 12px 24px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  background-color: red;
+  color: white;
+}
+
+.warning-btn {
+  padding: 12px 24px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  background-color: orange;
+  color: white;
+}
+
+.info-btn {
+  padding: 12px 24px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  background-color: rgb(9, 202, 236);
+  color: white;
+}
+
+.btn {
+  padding: 12px 24px;
+  border-radius: 18px;
+  border: none;
+  cursor: pointer;
+  background-color: gray;
+  color: black;
+}/*# sourceMappingURL=style.css.map */
